@@ -1,0 +1,25 @@
+{
+  "id": "CS02",
+  "name": "COMPASS",
+  "tagline": "Cloud vision, impact, and roadmap. Delivered in weeks, not months.",
+  "location": [
+    "EU"
+  ],
+  "industry": [
+    "Monitoring"
+  ],
+  "discipline": [
+    "Platform",
+    "Infrastructure",
+    "DevOps",
+    "CI/CD"
+  ],
+  "starry": {
+    "situation": "A European-based IT monitoring company sought a strategic roadmap for cloud adoption. With trends shifting toward cloud and hybrid deployments, leadership aimed to ensure ongoing client relevance and competitiveness.",
+    "task": "Assess the cloud technology landscape and craft a multi-cloud delivery approach, aligned with the company's operational model and considering both major commercial and leading free cloud offerings.",
+    "action": "We rapidly developed a capability mapping framework, enabling side-by-side comparisons of cloud platforms by key features and strengths. We evaluated three major providers and top-tier open-source alternatives, and outlined how development, testing, and delivery capabilities could evolve through cloud adoption.",
+    "result": "Delivered a comprehensive transition blueprint, empowering management to budget and plan a\n<strong>15–18 month</strong> phased cloud journey with confidence, mitigating risk of transition disruption.",
+    "reflection": "The engagement reinforced the importance of proactive discovery and demonstrated that software engineering principles could be applied to strategic assessments and roadmap development. By treating documentation as modular deliverables, the team established an iterative approach to planning, writing, revision, review and publication. This maintained delivery momentum while allowing individual components to progress toward approval independently. The reusable methodology combined discovery, vision, revision, capability mapping and progressive review and sign-off through a structured “Go to Green” approach. In retrospect, discovery could have been accelerated by requesting information in tranches aligned with individual deliverable modules rather than waiting for the complete discovery inventory.",
+    "yield": "The comprehensive 40-page assessment and strategic blueprint was delivered in one month by two people, compared with a conventional engagement requiring six people over six to nine months. This represents an estimated <strong>94.4–96.3%</strong> reduction in delivery effort. Accounting for projected cloud resource costs, the broader assessment estimated <strong>78%</strong> operational savings, supported by preliminary savings validation.<br><br>The strategy established the foundation for a global “follow the sun” Dev/QA/Delivery model, with projected benefits including a <strong>5×</strong> improvement in software delivery velocity and a <strong>93%</strong> reduction in installation time.<br><br>Beyond cloud adoption, the engagement established a foundation for broader digital transformation, improving the company’s ability to evolve its product offerings, operational efficiency and market agility."
+  }
+}
